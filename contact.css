@@ -1,0 +1,295 @@
+/* ===== قسم "اتصل بنا" وذيل الصفحة ===== */
+
+
+
+
+
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f9f8f3;
+      color: #0d3b26;
+    }
+
+    /* التذييل الرئيسي */
+    .alkawthar-footer {
+      position: relative;
+      background-color: #f9f8f3;
+      padding: 65px 30px 25px;
+      border-top: 1px solid rgba(197, 160, 89, 0.35);
+      overflow: hidden;
+    }
+
+    .footer-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr 1.1fr 1.15fr;
+      gap: 40px;
+      align-items: start;
+      padding-bottom: 45px;
+    }
+
+    /* العمود الأول: التعريف بالشركة */
+    .footer-brand h2 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #0d3b26;
+      margin-bottom: 8px;
+    }
+
+    .brand-ornament {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .brand-ornament .line {
+      width: 55px;
+      height: 1.5px;
+      background-color: #c5a059;
+    }
+
+    .brand-ornament .diamond {
+      width: 8px;
+      height: 8px;
+      background-color: #c5a059;
+      transform: rotate(45deg);
+    }
+
+    .footer-brand p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #2c3e35;
+      margin-bottom: 22px;
+      max-width: 340px;
+    }
+
+    .social-icons {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .social-icons a {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: #0d3b26;
+      color: #e5c158;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: 1px solid #c5a059;
+    }
+
+    .social-icons a:hover {
+      background-color: #c5a059;
+      color: #0d3b26;
+      transform: translateY(-3px);
+    }
+
+    .social-icons svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    /* عناوين الأعمدة */
+    .footer-col h3 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0d3b26;
+      margin-bottom: 20px;
+    }
+
+    /* العمود الثاني: روابط سريعة */
+    .quick-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .quick-links li a {
+      text-decoration: none;
+      color: #1f3329;
+      font-size: 16px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.25s ease;
+    }
+
+    .quick-links li a::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #c5a059;
+      transition: transform 0.25s ease;
+    }
+
+    .quick-links li a:hover {
+      color: #a88734;
+      transform: translateX(-4px);
+    }
+
+    /* العمود الثالث: اتصل بنا */
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+    }
+
+    .contact-item svg {
+      width: 18px;
+      height: 18px;
+      fill: #c5a059;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+
+    .contact-details strong {
+      display: block;
+      color: #0d3b26;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .contact-details span,
+    .contact-details a {
+      color: #2c3e35;
+      text-decoration: none;
+      direction: ltr;
+      display: inline-block;
+      font-weight: 600;
+    }
+
+    .contact-details a:hover {
+      color: #a88734;
+    }
+
+    /* العمود الرابع: بطاقة الخريطة */
+    .map-card {
+      background-color: #f4f1e6;
+      border: 1.5px solid #c5a059;
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(13, 59, 38, 0.06);
+    }
+
+    .map-card h4 {
+      font-size: 19px;
+      font-weight: 800;
+      color: #0d3b26;
+      margin-bottom: 12px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 155px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #dfd7c2;
+      margin-bottom: 10px;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #0d3b26;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+
+    .map-link:hover {
+      color: #a88734;
+    }
+
+    /* شريط حقوق النشر السفلي */
+    .footer-bottom {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-top: 20px;
+      padding-bottom: 20px;
+      border-top: 1.5px solid #c5a059;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+      color: #0d3b26;
+    }
+
+    /* زر الصعود للأعلى */
+    .scroll-top-btn {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      width: 42px;
+      height: 42px;
+      background-color: #0d3b26;
+      color: #e5c158;
+      border: 1.5px solid #c5a059;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      z-index: 99;
+    }
+
+    .scroll-top-btn.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .scroll-top-btn:hover {
+      background-color: #c5a059;
+      color: #0d3b26;
+      transform: translateY(-3px);
+    }
+
+    /* التجاوب مع الشاشات المتوسطة والصغيرة */
+    @media (max-width: 1024px) {
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
